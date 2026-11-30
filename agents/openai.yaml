@@ -1,0 +1,4 @@
+interface:
+  display_name: "汉语国际教师教案写作skill"
+  short_description: "编写和修订国际中文教育教案，保留教学过程与简明课堂用语"
+  default_prompt: "使用 $international-chinese-lesson-plan 编写教案，检查课堂语言、操练材料和时间安排。"
